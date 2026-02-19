@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mundos Digitales</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#0f2027;
+    color:white;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background: linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+    background-size:cover;
+    background-position:center;
+}
+
+header h1{
+    font-size:70px;
+    letter-spacing:4px;
+    margin:0;
+}
+
+header p{
+    font-size:20px;
+    width:70%;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin:40px;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    font-size:17px;
+    cursor:pointer;
+    background:#00c6ff;
+    color:black;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0072ff;
+    color:white;
+    transform:scale(1.05);
+}
+
+.content{
+    display:none;
+    background:white;
+    color:#333;
+    margin:40px;
+    padding:60px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+    line-height:1.9;
+}
+
+h2{
+    color:#0f2027;
+}
+
+h3{
+    margin-top:30px;
+    color:#203a43;
+}
+
+img{
+    width:60%;
+    display:block;
+    margin:25px auto;
+    border-radius:12px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+</style>
+
+<script>
+function mostrar(seccion){
+    var contenidos=document.getElementsByClassName("content");
+    for(var i=0;i<contenidos.length;i++){
+        contenidos[i].style.display="none";
+    }
+    document.getElementById(seccion).style.display="block";
+    window.scrollTo(0, document.getElementById(seccion).offsetTop);
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>MUNDOS DIGITALES</h1>
+    <p>
+        Los mundos digitales representan el entorno tecnológico donde convergen imágenes, sonidos,
+        videos y composiciones multimedia. En la actualidad, estos elementos forman parte esencial
+        de la comunicación, la educación, el entretenimiento y la publicidad, transformando
+        completamente la manera en que interactuamos con la información.
+    </p>
+</header>
+
+<div class="menu">
+    <button onclick="mostrar('imagenes')">Imágenes Digitales</button>
+    <button onclick="mostrar('audio')">Audio Digital</button>
+    <button onclick="mostrar('video')">Video Digital</button>
+    <button onclick="mostrar('composicion')">Composición Digital</button>
+</div>
+
+<!-- IMÁGENES -->
+<div id="imagenes" class="content">
+<h2>1. CREACIÓN DE IMÁGENES DIGITALES</h2>
+
+<h3>1.1 Formato de Imágenes Digitales</h3>
+<p>
+Las imágenes digitales están formadas por una matriz de píxeles que almacenan información
+mediante códigos binarios. Cada píxel representa un punto de color que, al combinarse con millones
+de otros, crea una representación visual completa.
+Los formatos más utilizados incluyen JPG, PNG, GIF, TIFF y BMP, cada uno con características
+específicas relacionadas con calidad, compresión y compatibilidad.
+</p>
+<p>
+El formato JPG utiliza compresión con pérdida, lo que reduce considerablemente el tamaño del archivo,
+aunque puede disminuir ligeramente la calidad. PNG permite fondos transparentes y mantiene mejor
+definición. TIFF se utiliza en impresión profesional debido a su alta calidad sin compresión.
+La resolución es un elemento fundamental; se mide en dpi o ppp y determina la nitidez de la imagen.
+</p>
+
+<h3>1.1.2 Edición y Diseño de Imágenes Digitales</h3>
+<p>
+La edición digital implica modificar características como brillo, contraste, saturación, balance de color,
+recorte y aplicación de filtros. También permite la eliminación de imperfecciones y la integración de
+múltiples capas para crear composiciones complejas.
+</p>
+<p>
+El diseño digital se basa en principios fundamentales como equilibrio, contraste, armonía, jerarquía visual
+y tipografía adecuada. Estos elementos garantizan que la imagen no solo sea atractiva,
+sino también funcional y comunicativa.
+</p>
+
+<h3>1.1.3 Comunicación a través de las Imágenes Digitales</h3>
+<p>
+Las imágenes son herramientas poderosas de comunicación visual. Pueden transmitir emociones,
+ideas y conceptos de manera inmediata sin necesidad de texto. En redes sociales, marketing
+y educación, las imágenes aumentan significativamente la interacción y comprensión del mensaje.
+</p>
+
+<h3>1.1.4 Formato de Impresión</h3>
+<p>
+Para impresión se utiliza el modelo CMYK, que trabaja con tintas físicas.
+Es recomendable trabajar con 300 dpi para asegurar calidad profesional.
+Además, deben considerarse aspectos como márgenes, sangrados y tipo de papel.
+</p>
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+</div>
+
+<!-- AUDIO -->
+<div id="audio" class="content">
+<h2>2. AUDIO DIGITAL</h2>
+
+<h3>1.2.1 Formato de Audio Digital</h3>
+<p>
+El audio digital convierte ondas sonoras en datos binarios mediante un proceso llamado muestreo.
+Los formatos más comunes incluyen MP3, WAV y AAC. El MP3 comprime el archivo reduciendo tamaño,
+mientras que WAV mantiene mayor fidelidad sonora.
+</p>
+
+<h3>1.2.2 Edición y Diseño de Audio Digital</h3>
+<p>
+La edición de audio permite cortar fragmentos, mezclar pistas, eliminar ruido de fondo,
+ajustar volumen y aplicar efectos especiales. Es esencial en producción musical,
+podcasts, cine y contenido multimedia.
+</p>
+
+<h3>1.2.3 Comunicación Efectiva Usando Audio</h3>
+<p>
+El tono, ritmo y entonación influyen directamente en la interpretación del mensaje.
+El audio puede generar emociones profundas y reforzar el impacto visual.
+</p>
+
+<h3>1.2.4 Repositorios de Audio</h3>
+<p>
+Existen plataformas digitales que ofrecen audios libres de derechos para proyectos educativos
+y creativos, facilitando la producción multimedia responsable.
+</p>
+
+<img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+</div>
+
+<!-- VIDEO -->
+<div id="video" class="content">
+<h2>3. VIDEO DIGITAL</h2>
+
+<h3>1.3.1 Formato de Videos</h3>
+<p>
+El video digital combina imágenes en movimiento y audio sincronizado.
+Formatos como MP4 ofrecen alta compatibilidad y buena calidad.
+</p>
+
+<h3>1.3.2 Edición y Diseño de Video</h3>
+<p>
+Permite integrar transiciones, efectos visuales, música y textos,
+mejorando la narrativa y el impacto visual.
+</p>
+
+<h3>1.3.3 Comunicación mediante Video</h3>
+<p>
+El video es uno de los medios más influyentes en la actualidad,
+utilizado en educación, publicidad y entretenimiento.
+</p>
+
+<h3>1.3.4 Repositorios de Video</h3>
+<p>
+Existen plataformas donde se pueden compartir y descargar videos educativos
+y creativos para enriquecer proyectos digitales.
+</p>
+
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+</div>
+
+<!-- COMPOSICIÓN -->
+<div id="composicion" class="content">
+<h2>4. COMPOSICIÓN DIGITAL</h2>
+
+<h3>1.4.1 Integración Multimedia</h3>
+<p>
+La composición digital integra imágenes, audio y video en un solo producto coherente.
+</p>
+
+<h3>1.4.2 Intención en la Composición</h3>
+<p>
+Cada elemento debe tener un propósito claro dentro del mensaje.
+</p>
+
+<h3>1.4.3 Comunicación Efectiva</h3>
+<p>
+La correcta combinación mejora la experiencia del usuario.
+</p>
+
+<h3>1.4.4 Impacto</h3>
+<p>
+Influye en emociones, percepción y comprensión del público.
+</p>
+
+<img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61">
+</div>
+
+<footer>
+Proyecto Académico - Mundos Digitales
+</footer>
+
+</body>
+</html>
+
+
+
+
+
